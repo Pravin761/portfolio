@@ -19,7 +19,8 @@ export const heroContent: HeroContent = {
   ],
   name: "Praveen Choudhary",
   title: "Independent Security Researcher",
-  tagline: "Windows Kernel Research · Bug Bounty Hunting · OSINT",
+  tagline: "I find bugs in things people trust. Then I report them, quietly and properly",
+  location: "Ahmedabad, Gujarat, India",and properly",
   location: "Ahmedabad, Gujarat, India",
 };
 
@@ -210,16 +211,6 @@ export const experience: ExperienceEntry[] = [
       "Contributed to cybersecurity awareness workflows within the cyber cell",
     ],
   },
-  {
-    role: "Student Coordinator",
-    org: "Parul University — Training & Placement Cell",
-    location: "Vadodara, Gujarat",
-    dateRange: "Feb 2024 — Mar 2025",
-    bullets: [
-      "Coordinated communication between students and corporate recruiters during placement drives",
-      "Managed training initiatives; awarded Best Lead Coordinator",
-    ],
-  },
 ];
 
 export interface EducationEntry {
@@ -313,7 +304,7 @@ export interface ContactContent {
 }
 
 export const contact: ContactContent = {
-  email: "x06p1ga@gmail.com",
+  email: "x06.p1ga@gmail.com",
   github: "https://github.com/Pravin761",
   linkedin: "https://www.linkedin.com/in/pravin-choudhary-b9515b29a/",
   blog: "https://medium.com/@pravin1214choudhary",
