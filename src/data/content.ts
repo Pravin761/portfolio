@@ -20,7 +20,6 @@ export const heroContent: HeroContent = {
   name: "Praveen Choudhary",
   title: "Independent Security Researcher",
   tagline: "I find bugs in things people trust. Then I report them, quietly and properly",
-  location: "Ahmedabad, Gujarat, India",and properly",
   location: "Ahmedabad, Gujarat, India",
 };
 
@@ -149,15 +148,6 @@ export const skills: SkillCategory[] = [
       "OSINT & Attack Surface Mapping",
       "Reverse Engineering (Ghidra)",
       "Active Directory Attacks",
-    ],
-  },
-  {
-    category: "Defensive",
-    skills: [
-      "Vulnerability Assessment",
-      "Digital Evidence Analysis",
-      "Incident Response",
-      "Security Auditing",
     ],
   },
   {
